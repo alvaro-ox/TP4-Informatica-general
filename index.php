@@ -88,7 +88,7 @@ require_once __DIR__ . '/templates/nav.php';
                         <td class="px-4 py-3.5 text-amber-300 font-bold tabular-nums">#<?php echo (int) $jugador['id_jugador']; ?></td>
                         <td class="px-4 py-3.5 font-bold text-cyan-300"><?php echo limpiar_texto($jugador['alias']); ?></td>
                         <td class="px-4 py-3.5 font-bold text-white"><?php echo limpiar_texto($jugador['nombre']); ?></td>
-                        <td class="px-4 py-3.5 text-zinc-200 tabular-nums"><?php echo (int) $jugador['edad']; ?> anos</td>
+                        <td class="px-4 py-3.5 text-zinc-200 tabular-nums"><?php echo (int) $jugador['edad']; ?> años</td>
                         <td class="px-4 py-3.5 text-zinc-200 tabular-nums"><?php echo limpiar_texto($jugador['fecha']); ?></td>
                         <td class="px-4 py-3.5 text-center">
                             <a href="puntajes.php?id_jugador=<?php echo (int) $jugador['id_jugador']; ?>" class="inline-flex items-center rounded border border-cyan-400 bg-zinc-950 px-3 py-1 text-xs font-bold text-cyan-300 hover:bg-cyan-400 hover:text-zinc-950 transicion-suave">
